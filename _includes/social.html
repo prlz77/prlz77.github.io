@@ -1,14 +1,14 @@
 <ul class="social-media">
     <li>
         <a href="#" id="footer-email" title="Email me">
-            <i class="fa fa-envelope"></i>
+            {% include icon.html name="mail" %}
         </a>
     </li>
 
     {% if site.harmony.social.twitter %}
     <li>
         <a title="Twitter" href="https://twitter.com/{{ site.harmony.social.twitter }}" target="_blank">
-            <i class="fa fa-twitter"></i>
+            {% include icon.html name="twitter" %}
         </a>
     </li>
     {% endif %}
@@ -16,7 +16,7 @@
     {% if site.harmony.social.github %}
     <li>
         <a title="Github" href="https://github.com/{{ site.harmony.social.github }}" target="_blank">
-            <i class="fa fa-github"></i>
+            {% include icon.html name="github" %}
         </a>
     </li>
     {% endif %}
@@ -25,7 +25,7 @@
     <li>
         <a title="Google Scholar" href="https://scholar.google.com/citations?user={{ site.harmony.social.scholar }}"
             target="_blank">
-            <i class="fa fa-graduation-cap"></i>
+            {% include icon.html name="graduation-cap" %}
         </a>
     </li>
     {% endif %}
@@ -33,7 +33,7 @@
     {% if site.harmony.social.linkedin %}
     <li>
         <a title="LinkedIn" href="https://www.linkedin.com/in/{{ site.harmony.social.linkedin }}" target="_blank">
-            <i class="fa fa-linkedin"></i>
+            {% include icon.html name="linkedin" %}
         </a>
     </li>
     {% endif %}

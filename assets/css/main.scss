@@ -176,6 +176,18 @@ i {
   font-style: italic;
 }
 
+/* inline SVG icons */
+.icon {
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+}
+
+.icon-2x {
+  width: 2em;
+  height: 2em;
+}
+
 /* --------------------------------
 
  Theme base
